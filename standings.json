@@ -1,0 +1,626 @@
+{
+ "semester": "Fall 2026",
+ "latest_snipe": "2026-12-12T00:30-05:00",
+ "totals": {
+  "snipes": 3367,
+  "selfies": 266,
+  "players": 53
+ },
+ "season": [
+  {
+   "rank": 1,
+   "name": "Benjamin M.",
+   "sibfam": "Sibfam 6",
+   "points": 665,
+   "snipes": 581,
+   "sniped": 111
+  },
+  {
+   "rank": 2,
+   "name": "Suzanne X.",
+   "sibfam": "Sibfam 4",
+   "points": 421,
+   "snipes": 390,
+   "sniped": 75
+  },
+  {
+   "rank": 3,
+   "name": "Kaitlyn C.",
+   "sibfam": "Sibfam 4",
+   "points": 229,
+   "snipes": 216,
+   "sniped": 36
+  },
+  {
+   "rank": 4,
+   "name": "Emmie Z.",
+   "sibfam": "Sibfam 4",
+   "points": 202,
+   "snipes": 160,
+   "sniped": 92
+  },
+  {
+   "rank": 5,
+   "name": "Cecilia X.",
+   "sibfam": "Sibfam 1",
+   "points": 195,
+   "snipes": 193,
+   "sniped": 105
+  },
+  {
+   "rank": 6,
+   "name": "Andrew J.",
+   "sibfam": "Sibfam 6",
+   "points": 172,
+   "snipes": 145,
+   "sniped": 44
+  },
+  {
+   "rank": 7,
+   "name": "Kevin L.",
+   "sibfam": "Sibfam 2",
+   "points": 166,
+   "snipes": 163,
+   "sniped": 145
+  },
+  {
+   "rank": 7,
+   "name": "Sophia L.",
+   "sibfam": "Sibfam 4",
+   "points": 166,
+   "snipes": 146,
+   "sniped": 42
+  },
+  {
+   "rank": 9,
+   "name": "Daniel P.",
+   "sibfam": "Sibfam 2",
+   "points": 137,
+   "snipes": 114,
+   "sniped": 59
+  },
+  {
+   "rank": 10,
+   "name": "William Z.",
+   "sibfam": "Sibfam 6",
+   "points": 119,
+   "snipes": 64,
+   "sniped": 106
+  },
+  {
+   "rank": 11,
+   "name": "Andy Y.",
+   "sibfam": "Sibfam 4",
+   "points": 113,
+   "snipes": 72,
+   "sniped": 160
+  },
+  {
+   "rank": 12,
+   "name": "Katherine C.",
+   "sibfam": "Sibfam 7",
+   "points": 99,
+   "snipes": 92,
+   "sniped": 52
+  },
+  {
+   "rank": 13,
+   "name": "Emily M",
+   "sibfam": "Sibfam 3",
+   "points": 92,
+   "snipes": 91,
+   "sniped": 15
+  },
+  {
+   "rank": 13,
+   "name": "Hannah S.",
+   "sibfam": "Sibfam 7",
+   "points": 92,
+   "snipes": 86,
+   "sniped": 30
+  },
+  {
+   "rank": 15,
+   "name": "Bruce T.",
+   "sibfam": "Sibfam 6",
+   "points": 90,
+   "snipes": 63,
+   "sniped": 88
+  },
+  {
+   "rank": 16,
+   "name": "Andrew C.",
+   "sibfam": "Sibfam 3",
+   "points": 74,
+   "snipes": 62,
+   "sniped": 36
+  },
+  {
+   "rank": 17,
+   "name": "Cindion H.",
+   "sibfam": "Sibfam 6",
+   "points": 72,
+   "snipes": 50,
+   "sniped": 56
+  },
+  {
+   "rank": 18,
+   "name": "Baochan F.",
+   "sibfam": "Sibfam 5",
+   "points": 68,
+   "snipes": 65,
+   "sniped": 27
+  },
+  {
+   "rank": 18,
+   "name": "Eric B.",
+   "sibfam": "Sibfam 6",
+   "points": 68,
+   "snipes": 40,
+   "sniped": 122
+  },
+  {
+   "rank": 20,
+   "name": "Raiden C.",
+   "sibfam": "Sibfam 1",
+   "points": 48,
+   "snipes": 46,
+   "sniped": 125
+  },
+  {
+   "rank": 20,
+   "name": "Michelle T.",
+   "sibfam": "Sibfam 6",
+   "points": 48,
+   "snipes": 37,
+   "sniped": 54
+  },
+  {
+   "rank": 22,
+   "name": "Jordan C.",
+   "sibfam": "Sibfam 2",
+   "points": 47,
+   "snipes": 41,
+   "sniped": 35
+  },
+  {
+   "rank": 23,
+   "name": "Alice Y.",
+   "sibfam": "Sibfam 7",
+   "points": 45,
+   "snipes": 45,
+   "sniped": 53
+  },
+  {
+   "rank": 23,
+   "name": "Jonathan M.",
+   "sibfam": "Sibfam 3",
+   "points": 45,
+   "snipes": 40,
+   "sniped": 48
+  },
+  {
+   "rank": 25,
+   "name": "Kate W.",
+   "sibfam": "Sibfam 2",
+   "points": 44,
+   "snipes": 41,
+   "sniped": 73
+  },
+  {
+   "rank": 26,
+   "name": "Yan L.",
+   "sibfam": "Sibfam 2",
+   "points": 40,
+   "snipes": 25,
+   "sniped": 88
+  },
+  {
+   "rank": 27,
+   "name": "Katherina H.",
+   "sibfam": "Sibfam 6",
+   "points": 32,
+   "snipes": 25,
+   "sniped": 26
+  },
+  {
+   "rank": 28,
+   "name": "Ellie X.",
+   "sibfam": "Sibfam 3",
+   "points": 31,
+   "snipes": 28,
+   "sniped": 75
+  },
+  {
+   "rank": 29,
+   "name": "Rella W.",
+   "sibfam": "Sibfam 3",
+   "points": 30,
+   "snipes": 26,
+   "sniped": 87
+  },
+  {
+   "rank": 30,
+   "name": "rory l.",
+   "sibfam": "Sibfam 5",
+   "points": 26,
+   "snipes": 25,
+   "sniped": 51
+  },
+  {
+   "rank": 31,
+   "name": "Claire C.",
+   "sibfam": "Sibfam 4",
+   "points": 25,
+   "snipes": 18,
+   "sniped": 30
+  },
+  {
+   "rank": 32,
+   "name": "Lola G.",
+   "sibfam": "Sibfam 1",
+   "points": 23,
+   "snipes": 22,
+   "sniped": 47
+  },
+  {
+   "rank": 32,
+   "name": "Darren S.",
+   "sibfam": "Sibfam 5",
+   "points": 23,
+   "snipes": 19,
+   "sniped": 7
+  },
+  {
+   "rank": 32,
+   "name": "Mike Y.",
+   "sibfam": "Sibfam 3",
+   "points": 23,
+   "snipes": 18,
+   "sniped": 27
+  },
+  {
+   "rank": 32,
+   "name": "Ella T.",
+   "sibfam": "Sibfam 7",
+   "points": 23,
+   "snipes": 14,
+   "sniped": 30
+  },
+  {
+   "rank": 36,
+   "name": "Edison C.",
+   "sibfam": "Sibfam 7",
+   "points": 21,
+   "snipes": 21,
+   "sniped": 38
+  },
+  {
+   "rank": 37,
+   "name": "Mirica W.",
+   "sibfam": "Sibfam 7",
+   "points": 14,
+   "snipes": 14,
+   "sniped": 36
+  },
+  {
+   "rank": 37,
+   "name": "Owen Z.",
+   "sibfam": "Sibfam 1",
+   "points": 14,
+   "snipes": 12,
+   "sniped": 101
+  },
+  {
+   "rank": 39,
+   "name": "Chanho L.",
+   "sibfam": "Sibfam 1",
+   "points": 12,
+   "snipes": 12,
+   "sniped": 35
+  },
+  {
+   "rank": 40,
+   "name": "Diana K.",
+   "sibfam": "Sibfam 5",
+   "points": 9,
+   "snipes": 9,
+   "sniped": 39
+  },
+  {
+   "rank": 40,
+   "name": "Kaitlyn S.",
+   "sibfam": "Sibfam 3",
+   "points": 9,
+   "snipes": 6,
+   "sniped": 68
+  },
+  {
+   "rank": 42,
+   "name": "Chloe M.",
+   "sibfam": null,
+   "points": 7,
+   "snipes": 7,
+   "sniped": 22
+  },
+  {
+   "rank": 42,
+   "name": "Joy S.",
+   "sibfam": "Sibfam 5",
+   "points": 7,
+   "snipes": 5,
+   "sniped": 54
+  },
+  {
+   "rank": 44,
+   "name": "Leanna L.",
+   "sibfam": "Sibfam 2",
+   "points": 6,
+   "snipes": 5,
+   "sniped": 25
+  },
+  {
+   "rank": 44,
+   "name": "Brianna Z.",
+   "sibfam": "Sibfam 5",
+   "points": 6,
+   "snipes": 3,
+   "sniped": 72
+  },
+  {
+   "rank": 46,
+   "name": "Winston C.",
+   "sibfam": "Sibfam 2",
+   "points": 5,
+   "snipes": 4,
+   "sniped": 166
+  },
+  {
+   "rank": 46,
+   "name": "Lily S.",
+   "sibfam": "Sibfam 2",
+   "points": 5,
+   "snipes": 0,
+   "sniped": 9
+  },
+  {
+   "rank": 48,
+   "name": "Michelle H.",
+   "sibfam": "Sibfam 3",
+   "points": 4,
+   "snipes": 0,
+   "sniped": 7
+  },
+  {
+   "rank": 49,
+   "name": "Chloe C.",
+   "sibfam": "Sibfam 4",
+   "points": 3,
+   "snipes": 2,
+   "sniped": 54
+  },
+  {
+   "rank": 49,
+   "name": "Olivia K.",
+   "sibfam": "Sibfam 5",
+   "points": 3,
+   "snipes": 2,
+   "sniped": 34
+  },
+  {
+   "rank": 49,
+   "name": "Lily P.",
+   "sibfam": "Sibfam 4",
+   "points": 3,
+   "snipes": 1,
+   "sniped": 30
+  },
+  {
+   "rank": 52,
+   "name": "Toby",
+   "sibfam": "Sibfam 1",
+   "points": 2,
+   "snipes": 1,
+   "sniped": 40
+  },
+  {
+   "rank": 52,
+   "name": "王冀予",
+   "sibfam": "Sibfam 1",
+   "points": 2,
+   "snipes": 0,
+   "sniped": 54
+  }
+ ],
+ "week": {
+  "since": "2026-12-10",
+  "snipes": 23,
+  "people": [
+   {
+    "rank": 1,
+    "name": "Benjamin M.",
+    "sibfam": "Sibfam 6",
+    "points": 7,
+    "snipes": 7,
+    "sniped": 1
+   },
+   {
+    "rank": 1,
+    "name": "Daniel P.",
+    "sibfam": "Sibfam 2",
+    "points": 7,
+    "snipes": 7,
+    "sniped": 0
+   },
+   {
+    "rank": 3,
+    "name": "Sophia L.",
+    "sibfam": "Sibfam 4",
+    "points": 4,
+    "snipes": 3,
+    "sniped": 0
+   },
+   {
+    "rank": 4,
+    "name": "Raiden C.",
+    "sibfam": "Sibfam 1",
+    "points": 2,
+    "snipes": 2,
+    "sniped": 1
+   },
+   {
+    "rank": 5,
+    "name": "Kate W.",
+    "sibfam": "Sibfam 2",
+    "points": 1,
+    "snipes": 1,
+    "sniped": 0
+   },
+   {
+    "rank": 5,
+    "name": "Baochan F.",
+    "sibfam": "Sibfam 5",
+    "points": 1,
+    "snipes": 1,
+    "sniped": 0
+   },
+   {
+    "rank": 5,
+    "name": "Bruce T.",
+    "sibfam": "Sibfam 6",
+    "points": 1,
+    "snipes": 1,
+    "sniped": 1
+   },
+   {
+    "rank": 5,
+    "name": "Cecilia X.",
+    "sibfam": "Sibfam 1",
+    "points": 1,
+    "snipes": 1,
+    "sniped": 1
+   },
+   {
+    "rank": 5,
+    "name": "Emmie Z.",
+    "sibfam": "Sibfam 4",
+    "points": 1,
+    "snipes": 0,
+    "sniped": 2
+   }
+  ]
+ },
+ "sibfams": [
+  {
+   "rank": 1,
+   "name": "Sibfam 6",
+   "members": 8,
+   "points": 1266,
+   "per_member": "158.25"
+  },
+  {
+   "rank": 2,
+   "name": "Sibfam 4",
+   "members": 8,
+   "points": 1162,
+   "per_member": "145.25"
+  },
+  {
+   "rank": 3,
+   "name": "Sibfam 2",
+   "members": 8,
+   "points": 450,
+   "per_member": "56.25"
+  },
+  {
+   "rank": 4,
+   "name": "Sibfam 7",
+   "members": 6,
+   "points": 294,
+   "per_member": "49.00"
+  },
+  {
+   "rank": 5,
+   "name": "Sibfam 3",
+   "members": 8,
+   "points": 308,
+   "per_member": "38.50"
+  },
+  {
+   "rank": 6,
+   "name": "Sibfam 1",
+   "members": 8,
+   "points": 296,
+   "per_member": "37.00"
+  },
+  {
+   "rank": 7,
+   "name": "Sibfam 5",
+   "members": 7,
+   "points": 142,
+   "per_member": "20.29"
+  }
+ ],
+ "most_sniped": [
+  {
+   "rank": 1,
+   "name": "Winston C.",
+   "sibfam": "Sibfam 2",
+   "sniped": 166
+  },
+  {
+   "rank": 2,
+   "name": "Andy Y.",
+   "sibfam": "Sibfam 4",
+   "sniped": 160
+  },
+  {
+   "rank": 3,
+   "name": "Kevin L.",
+   "sibfam": "Sibfam 2",
+   "sniped": 145
+  },
+  {
+   "rank": 4,
+   "name": "Raiden C.",
+   "sibfam": "Sibfam 1",
+   "sniped": 125
+  },
+  {
+   "rank": 5,
+   "name": "Eric B.",
+   "sibfam": "Sibfam 6",
+   "sniped": 122
+  },
+  {
+   "rank": 6,
+   "name": "Benjamin M.",
+   "sibfam": "Sibfam 6",
+   "sniped": 111
+  },
+  {
+   "rank": 7,
+   "name": "William Z.",
+   "sibfam": "Sibfam 6",
+   "sniped": 106
+  },
+  {
+   "rank": 8,
+   "name": "Cecilia X.",
+   "sibfam": "Sibfam 1",
+   "sniped": 105
+  },
+  {
+   "rank": 9,
+   "name": "Owen Z.",
+   "sibfam": "Sibfam 1",
+   "sniped": 101
+  },
+  {
+   "rank": 10,
+   "name": "Emmie Z.",
+   "sibfam": "Sibfam 4",
+   "sniped": 92
+  }
+ ]
+}
